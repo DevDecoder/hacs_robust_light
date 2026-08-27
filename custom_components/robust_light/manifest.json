@@ -1,0 +1,9 @@
+{
+  "domain": "robust_light",
+  "name": "Robust Light",
+  "codeowners": [],
+  "documentation": "https://github.com/MarkGodwin/hacs_robust_light",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "version": "0.1.0"
+}

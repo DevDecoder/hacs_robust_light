@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Robust Light",
+        "description": "Choose the light you want to wrap.",
+        "data": {
+          "target_light": "Target Light Entity",
+          "name": "Name (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Robust Light",
+        "description": "Adjust the settings for how robust light commands and verifies the target entity.",
+        "data": {
+          "hide_original": "Hide original entity",
+          "split_commands": "Split commands (Color then Brightness)",
+          "split_delay_ms": "Split command delay (ms)",
+          "max_retries": "Maximum retries",
+          "initial_retry_delay": "Initial retry delay (seconds)",
+          "brightness_tolerance": "Brightness mismatch tolerance"
+        }
+      }
+    }
+  }
+}
